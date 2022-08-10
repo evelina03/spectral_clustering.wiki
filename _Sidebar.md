@@ -1,9 +1,9 @@
-# [Home](https://github.com/evelina03/spectral_clustering/wiki)
+## [Home](https://github.com/evelina03/spectral_clustering/wiki)
 
-# [Data Models]()
-## [Graph Data Models](https://github.com/evelina03/spectral_clustering/wiki/Graphic-data-models)
+## [Data Models]()
+* [Graph Data Models](https://github.com/evelina03/spectral_clustering/wiki/Graphic-data-models)
 
-# [Clustering]()
-## [Kmeans]()
-## [OPTICS]()
-## [Agglomerative]()
+## [Clustering]()
+* [Kmeans]()
+* [OPTICS]()
+* [Agglomerative]()
