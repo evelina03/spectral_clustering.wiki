@@ -7,3 +7,4 @@
 * [Kmeans]()
 * [OPTICS]()
 * [Agglomerative]()
+* [Spectral]()
