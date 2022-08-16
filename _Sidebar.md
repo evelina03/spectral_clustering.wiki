@@ -5,6 +5,6 @@
 
 ## [Clustering]()
 * [Kmeans]()
-* [OPTICS]()
+* [OPTICS](https://github.com/evelina03/spectral_clustering/wiki/OPTICS)
 * [Agglomerative]()
 * [Spectral]()
