@@ -24,16 +24,16 @@ Step 1: Import the required libraries
 Step 2: Load the data
 One can load data using csv file
 
-(<img width="269" alt="Screenshot 2022-08-16 200840" src="https://user-images.githubusercontent.com/25837077/184949461-1587c52a-704a-412f-8c89-25b13f4147bf.png">)
+<img width="400" alt="Screenshot 2022-08-16 200840" src="https://user-images.githubusercontent.com/25837077/184949461-1587c52a-704a-412f-8c89-25b13f4147bf.png">
 
 Step 3: Build the clustering model
 Optics() method from sklearn is used.
-(<img width="427" alt="Screenshot 2022-08-16 200918" src="https://user-images.githubusercontent.com/25837077/184949623-6c0cb977-e6cf-492a-b6b3-e812d4aac75e.png">)
+<img width="400" alt="Screenshot 2022-08-16 200918" src="https://user-images.githubusercontent.com/25837077/184949623-6c0cb977-e6cf-492a-b6b3-e812d4aac75e.png">
 
 Step 4: Visualize the results.
 We have simplified the visualization using PCA (Principal Component Analysis) since it simplifies the complexity of data with higher dimensions.
 
-(<img width="308" alt="Screenshot 2022-08-16 201005" src="https://user-images.githubusercontent.com/25837077/184949666-105d630d-267f-4eb0-af65-6b0d1ee63df7.png">)
+<img width="400" alt="Screenshot 2022-08-16 201005" src="https://user-images.githubusercontent.com/25837077/184949666-105d630d-267f-4eb0-af65-6b0d1ee63df7.png">
 
 
 ## Pros and Cons of optics clustering
