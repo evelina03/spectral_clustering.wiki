@@ -19,6 +19,7 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 
 ## Steps for optics clustering using Python
 **Step 1**: Import the required libraries
+
 <img width="400" alt="Screenshot 2022-08-16 200226" src="https://user-images.githubusercontent.com/25837077/184951658-2294b0c1-16db-40ec-9368-027d2264b46d.png">
 
 
