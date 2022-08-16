@@ -1,0 +1,24 @@
+# OPTICS CLUSTERING
+
+## Introduction 
+Ordering points to identify the cluster structure abbreviated as OPTICS is a density-based clustering and can be considered extended DBSCAN. Instead of assigning cluster membership, OPTICS stores the order in which points/objects are processed. In addition to parameters Minimum point (MinPts) and threshold value (ε), OPTICS clustering requires core distance and a reachability distance for each object.
+
+### Definition 
+**Minimum point (MinPts)**: MinPts is the minimum number of neighbors within “εps” radius.
+
+**threshold value (εps)**: Eps defines the radius of neighborhood around a point.
+
+**Core distance**: It is the minimum value of radius required to classify a given point as a core point. If the given point is not a Core point, then it’s Core Distance is undefined.
+
+![Fig 1.1](img width="340" alt="core" src="https://user-images.githubusercontent.com/25837077/184937245-340a9672-c4d7-4e26-928e-088e518fa065.png")
+
+**Reachability distance**:Lets take a data point q. The Reachability distance between a point p and q is the maximum of the Core Distance of p and the Euclidean Distance between p and q. The Reachability Distance is not defined if q is not a Core point.
+![Fig 1.2](img width="340" alt="reach" src="https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png")
+
+
+
+| PROS | CONS |
+|----------------|-------------------|
+|Discovers clusters with arbitrary shapes||
+|||
+
