@@ -3,17 +3,17 @@
 ## Introduction 
 Ordering points to identify the cluster structure abbreviated as OPTICS is a density-based clustering and can be considered an extended version of DBSCAN. Instead of assigning cluster membership, OPTICS stores the order in which points/objects are processed. In addition to parameters Minimum point (MinPts) and threshold value (εps), OPTICS clustering requires core distance and a reachability distance for each object.[1]
 
-### Definition 
+## Definitions 
 
-**Minimum point (MinPts)**: MinPts is the minimum number of neighbors within “εps” radius.
+* **Minimum point (MinPts)**: MinPts is the minimum number of neighbors within “εps” radius.
 
-**Threshold value (εps)**: Eps defines the radius of the neighborhood around a point.
+* **Threshold value (εps)**: Eps defines the radius of the neighborhood around a point.
 
-**Core distance**: It is the minimum value of radius required to classify a given point as a core point. If the given point is not a Core point, then it’s Core Distance is undefined.
+* **Core distance**: It is the minimum value of radius required to classify a given point as a core point. If the given point is not a Core point, then it’s Core Distance is undefined.
 
 ![Fig 1.1](https://user-images.githubusercontent.com/25837077/184937245-340a9672-c4d7-4e26-928e-088e518fa065.png)
 
-**Reachability distance**:Lets take a data point q. The Reachability distance between a point p and q is the maximum of the Core Distance of p and the Euclidean Distance between p and q. The Reachability Distance is not defined if q is not a Core point.
+* **Reachability distance**:Lets take a data point q. The Reachability distance between a point p and q is the maximum of the Core Distance of p and the Euclidean Distance between p and q. The Reachability Distance is not defined if q is not a Core point.
 
 ![Fig 1.2](https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png)
 
@@ -37,7 +37,7 @@ We have simplified the visualization using PCA (Principal Component Analysis) si
 <img width="400" alt="Screenshot 2022-08-16 201005" src="https://user-images.githubusercontent.com/25837077/184949666-105d630d-267f-4eb0-af65-6b0d1ee63df7.png">
 
 
-## Pros and Cons of optics clustering
+## Pros/Cons of optics clustering
 
 | PROS | CONS |
 |----------------|-------------------|
