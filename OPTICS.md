@@ -17,7 +17,10 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 
 ![Fig 1.2](https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png)
 
-#Pros and Cons of optics clustering
+## Steps for optics clustering
+
+
+## Pros and Cons of optics clustering
 
 | PROS | CONS |
 |----------------|-------------------|
@@ -26,5 +29,11 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 |Insensity to parameter settings||
 
 
-#Time complexity
+## Time complexity
 Time : O ( n 2 )
+
+## References
+1. Ankerst, M., Breunig, M. M., Kriegel, H. P., & Sander, J. (1999). OPTICS: Ordering points to identify the clustering structure. ACM Sigmod record, 28(2), 49-60.
+2. Juneja, T. (2021, August 6). OPTICS CLUSTERINGTanya Juneja. Retrieved August 16, 2022, from https://www.madrasresearch.org/post/optics-clustering. 
+
+
