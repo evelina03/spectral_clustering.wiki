@@ -18,7 +18,7 @@ Regardless of the variant of agglomerative clustering algorithm, the steps that 
 |Easy to implement|Very sensitive to ourliers|
 | No need for information about how many numbers of clusters are required|It is not possible to undo the previous step|
 
-## Time and space complexity of Agglomerative Clustering Algorithm
+## Time and space complexity of Agglomerative Clustering Algorithm [3]
 **Time complexity**: O(N3) 
 **Space complexity**: O(N2) 
 
