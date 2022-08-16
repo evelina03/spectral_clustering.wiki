@@ -7,4 +7,4 @@
 * [K-Means](https://github.com/evelina03/spectral_clustering/wiki/K-Means-Clustering)
 * [OPTICS](https://github.com/evelina03/spectral_clustering/wiki/OPTICS)
 * [Agglomerative](https://github.com/evelina03/spectral_clustering/wiki/Agglomerative-Clustering)
-* [Spectral]()
+* [Spectral](https://github.com/evelina03/spectral_clustering/wiki/Spectral-Clustering)
