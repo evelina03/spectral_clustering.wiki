@@ -10,10 +10,10 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 
 **Core distance**: It is the minimum value of radius required to classify a given point as a core point. If the given point is not a Core point, then it’s Core Distance is undefined.
 
-![Fig 1.1](img width="340" alt="core" src="https://user-images.githubusercontent.com/25837077/184937245-340a9672-c4d7-4e26-928e-088e518fa065.png")
+![Fig 1.1](https://user-images.githubusercontent.com/25837077/184937245-340a9672-c4d7-4e26-928e-088e518fa065.png)
 
 **Reachability distance**:Lets take a data point q. The Reachability distance between a point p and q is the maximum of the Core Distance of p and the Euclidean Distance between p and q. The Reachability Distance is not defined if q is not a Core point.
-![Fig 1.2](img width="340" alt="reach" src="https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png")
+![Fig 1.2](https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png)
 
 
 
