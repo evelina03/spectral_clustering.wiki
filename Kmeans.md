@@ -14,6 +14,13 @@
 
 ## Pros/Cons of K-Means Algorithm[[2]](#2)
 
+| Pros | Cons |
+| ------------- | ------------- |
+| Easy to implement | Sensitive to initialization |
+| Terminates at local optimum | Unable to handle noisy data or outliers  |
+| No overlapping of the clusters | Needs specified number of clusters a priori |
+| Efficient for large number of data | Difficult to compare with different numbers of clusters  |
+
 ## Time and space complexity of K-Means Algorithm [[1]](#1)
 * Time complexity – _O(nkl)_, where _n_ – number of patterns, _k_ – number of clusters, _l_ – number of iterations
 * Space complexity – _O(k+n)_ 
