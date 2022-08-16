@@ -28,5 +28,5 @@ Abu Abbas, O. (2008). International Arab Conference on Information Technology (A
 
 
 <a id="3">[3]</a>
-Debomit Dey.(https://auth.geeksforgeeks.org/user/Debomit%20Dey/articles)(2021, October 6). ML | Hierarchical clustering (Agglomerative and Divisive clustering). Retrieved August 16, 2022 from https://www.geeksforgeeks.org/ml-hierarchical-clustering-agglomerative-and-divisive-clustering/
+Debomit Dey.(2021, October 6). ML | Hierarchical clustering (Agglomerative and Divisive clustering). Retrieved August 16, 2022 from https://www.geeksforgeeks.org/ml-hierarchical-clustering-agglomerative-and-divisive-clustering/
  
