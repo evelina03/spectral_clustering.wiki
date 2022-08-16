@@ -35,5 +35,5 @@ their symptoms is used. For visualising the clustering (with k=2) the method of 
 Abu Abbas, O. (2008). International Arab Conference on Information Technology (ACIT). Comparisons Between Data Clustering Algorithms, Vol. 5, No. 3, 320–325. Retrieved August 16, 2022, from https://iajit.org/portal/PDF/vol.5,no.3/15-191.pdf.  
 <a id="2">[2]</a>
 Sundaram, V.M. (2012). HIGH DIMENSIONAL DATA ANALYSIS.  
-<a id="3">[3]</a>  
+<a id="3">[3]</a>
 Lever, J., Krzywinski, M. & Altman, N. Principal component analysis. Nat Methods 14, 641–642 (2017). https://doi.org/10.1038/nmeth.4346
