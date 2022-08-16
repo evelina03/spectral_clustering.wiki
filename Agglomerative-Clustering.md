@@ -19,10 +19,14 @@ Regardless of the variant of agglomerative clustering algorithm, the steps that 
 | No need for information about how many numbers of clusters are required|It is not possible to undo the previous step|
 
 ## Time and space complexity of Agglomerative Clustering Algorithm
-Time complexity: O(N3) 
-Space complexity: O(N2) 
+**Time complexity**: O(N3) 
+**Space complexity**: O(N2) 
 
 #### References
 <a id="1">[1]</a>
 Abu Abbas, O. (2008). International Arab Conference on Information Technology (ACIT). Comparisons Between Data Clustering Algorithms, Vol. 5, No. 3, 320–325. Retrieved August 16, 2022, from https://iajit.org/portal/PDF/vol.5,no.3/15-191.pdf.
+
+
+<a id="3">[3]</a>
+Debomit Dey.(https://auth.geeksforgeeks.org/user/Debomit%20Dey/articles)(2021, October 6). ML | Hierarchical clustering (Agglomerative and Divisive clustering). Retrieved August 16, 2022 from https://www.geeksforgeeks.org/ml-hierarchical-clustering-agglomerative-and-divisive-clustering/
  
