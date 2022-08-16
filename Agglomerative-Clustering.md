@@ -3,7 +3,7 @@ Agglomerative Clustering is part of the group of hierarchical clustering. In con
 *  hierarchical clustering algorithms combine or divide existing groups  
 * this result in creating a hierarchical structure  
 * different types of clustering use different type of distance between the members of two clusters  
-	** complete linkage (maximum distance), average linkage (average distance) and single linkage (minimum distance)  
+	* complete linkage (maximum distance), average linkage (average distance) and single linkage (minimum distance)  
 ## Steps of Agglomerative Clustering Algorithm [[1]](#1)
 Regardless of the variant of agglomerative clustering algorithm, the steps that are followed are the same.  
 1. Computing the proximity matrix containing the distance between each member, which leads to forming patterns, which are treated as clusters
