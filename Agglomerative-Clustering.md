@@ -27,7 +27,7 @@ After specifying the number of clusters and the type of linkage, the hierarchica
 | No need for information about how many numbers of clusters are required|It is not possible to undo the previous step|
 
 ## Time and space complexity of Agglomerative Clustering Algorithm [3]
-**Time complexity**: O(N3) 
+**Time complexity**: O(N3)  
 **Space complexity**: O(N2) 
 
 #### References
