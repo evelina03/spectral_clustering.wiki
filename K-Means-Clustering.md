@@ -6,11 +6,11 @@
 
 ## Steps of K-Means Algorithm
 1. Choosing k-number of clusters
-2. Initializing the vectors of the K clusters (randomly selected)
+2. Initializing the vectors of the K centroids (randomly selected)
 3. For every new sample vector do:  
-	3.1. Computing the distance between the new vector and every cluster’s vector (most common using the method of Euclidean distance)  
-	3.2. Assigning each object to the closest centroid  
-	3.3. Recomputing the closest vector with the new vector   
+	3.1. Computing the distance between the new vector and every centroid’s vector (most common using the method of Euclidean distance)  
+	3.2. Recomputing the closest vector with the new vector   
+        3.3. Recomputing every centroid's vector (with the use of SSE _(Sum of Squared Errors)_)
 
 At the end K-Means would look something similar to the image shown below. For this, dataset of patients with information about the patients and 
 their symptoms is used. For visualising the clustering (with k=2) the method of PCA (Principal Component Analysis) is implied. PCA is preferred for this dataset, because it 'simplifies the complexity in high-dimensional data while retaining trends and patterns. It does this by transforming the data into fewer dimensions, which act as summaries of features' [[3]](#3).
