@@ -4,7 +4,7 @@
 * [Graph Data Models](https://github.com/evelina03/spectral_clustering/wiki/Graphic-data-models)
 
 ## [Clustering]()
-* [Kmeans]()
+* [Kmeans](https://github.com/evelina03/spectral_clustering/wiki/K-Means)
 * [OPTICS](https://github.com/evelina03/spectral_clustering/wiki/OPTICS)
 * [Agglomerative]()
 * [Spectral]()
