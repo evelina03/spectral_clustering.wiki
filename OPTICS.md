@@ -52,6 +52,6 @@ We have simplified the visualization using PCA (Principal Component Analysis) si
 
 ## References
 1. Ankerst, M., Breunig, M. M., Kriegel, H. P., & Sander, J. (1999). OPTICS: Ordering points to identify the clustering structure. ACM Sigmod record, 28(2), 49-60.
-2. Juneja, T. (2021, August 6). OPTICS CLUSTERINGTanya Juneja. Retrieved August 16, 2022, from https://www.madrasresearch.org/post/optics-clustering. 
+2. Juneja, T. (2021, August 6). OPTICS CLUSTERING. Retrieved August 16, 2022, from https://www.madrasresearch.org/post/optics-clustering. 
 3. Roy - II, B. R. (2021, June 25). Retrieved August 16, 2022, from https://bobrupakroy.medium.com/optics-clustering-intro-76dcdaf94bde. 
 
