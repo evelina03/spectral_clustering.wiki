@@ -1,7 +1,7 @@
 # OPTICS CLUSTERING
 
 ## Introduction 
-Ordering points to identify the cluster structure abbreviated as OPTICS is a density-based clustering and can be considered extended DBSCAN. Instead of assigning cluster membership, OPTICS stores the order in which points/objects are processed. In addition to parameters Minimum point (MinPts) and threshold value (εps), OPTICS clustering requires core distance and a reachability distance for each object.
+Ordering points to identify the cluster structure abbreviated as OPTICS is a density-based clustering and can be considered an extended version of DBSCAN. Instead of assigning cluster membership, OPTICS stores the order in which points/objects are processed. In addition to parameters Minimum point (MinPts) and threshold value (εps), OPTICS clustering requires core distance and a reachability distance for each object.
 
 ### Definition 
 
