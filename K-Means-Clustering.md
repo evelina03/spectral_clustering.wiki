@@ -27,8 +27,8 @@ their symptoms is used. For visualising the clustering (with k=2) the method of 
 | Efficient for large number of data | Difficult to compare with different numbers of clusters  |
 
 ## Time and space complexity of K-Means Algorithm [[1]](#1)
-* Time complexity – _O(nkl)_, where _n_ – number of patterns, _k_ – number of clusters, _l_ – number of iterations
-* Space complexity – _O(k+n)_ 
+* **Time complexity**: _O(nkl)_, where _n_ – number of patterns, _k_ – number of clusters, _l_ – number of iterations
+* **Space complexity**: _O(k+n)_ 
 
 #### References
 <a id="1">[1]</a>
