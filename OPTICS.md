@@ -28,7 +28,7 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 
 **Step 5**: Repeat the process for the next closest point
 
-Check the link for the steps for optical clustering using Python -> OPTICS.ipynb(https://github.com/evelina03/spectral_clustering/blob/main/Dataset_1/OPTICS.ipynb)
+Check the link for the steps for optical clustering using Python -> [OPTICS.ipynb (https://git[hub.com/evelina03/spectral_clustering/blob/main/Dataset_1/OPTICS.ipynb)
 
 
 ## Pros/Cons of optics clustering
