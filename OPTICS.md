@@ -18,24 +18,17 @@ Ordering points to identify the cluster structure abbreviated as OPTICS is a den
 ![Fig 1.2](https://user-images.githubusercontent.com/25837077/184937266-6ffa0dda-785e-4946-bc20-f5adc7a0febd.png)
 
 ## Steps for optics clustering using Python
-**Step 1**: Import the required libraries
+**Step 1**: for each point in the database initialize the reachability distance
 
-<img width="400" alt="Screenshot 2022-08-16 200226" src="https://user-images.githubusercontent.com/25837077/184951658-2294b0c1-16db-40ec-9368-027d2264b46d.png">
+**Step 2**: Using epsilon and minPts, find all the neighbors of the selected point
 
+**Step 3**:Check if the selected point is not noise. A point is noise if the core distance is undefined
 
-**Step 2**: Load the data
-One can load data using csv file
+**Step 4**: Initialize a priority queue to get the closest data point in terms of reachability distance
 
-<img width="400" alt="Screenshot 2022-08-16 200840" src="https://user-images.githubusercontent.com/25837077/184949461-1587c52a-704a-412f-8c89-25b13f4147bf.png">
+**Step 5**: Repeat the process for the next closest point
 
-**Step 3**: Build the clustering model
-Optics() method from sklearn is used.
-<img width="400" alt="Screenshot 2022-08-16 200918" src="https://user-images.githubusercontent.com/25837077/184949623-6c0cb977-e6cf-492a-b6b3-e812d4aac75e.png">
-
-**Step 4**: Visualize the results.
-We have simplified the visualization using PCA (Principal Component Analysis) since it simplifies the complexity of data with higher dimensions.
-
-<img width="400" alt="Screenshot 2022-08-16 201005" src="https://user-images.githubusercontent.com/25837077/184949666-105d630d-267f-4eb0-af65-6b0d1ee63df7.png">
+Check the link for the steps for optical clustering using Python -> OPTICS.ipynb(https://github.com/evelina03/spectral_clustering/blob/main/Dataset_1/OPTICS.ipynb)
 
 
 ## Pros/Cons of optics clustering
@@ -48,7 +41,7 @@ We have simplified the visualization using PCA (Principal Component Analysis) si
 
 
 ## Time complexity[2]
-**Time Complexity** : O ( n 2 )
+**Time Complexity** :O(n2)
 
 ## References
 1. Ankerst, M., Breunig, M. M., Kriegel, H. P., & Sander, J. (1999). OPTICS: Ordering points to identify the clustering structure. ACM Sigmod record, 28(2), 49-60.
