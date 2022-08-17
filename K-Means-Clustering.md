@@ -17,6 +17,9 @@ their symptoms is used. For visualising the clustering (with k=2) the method of 
 
 ![K-Means of Dataset, analysing Death Event from Heart Failure](https://user-images.githubusercontent.com/107316895/184944822-55cb9940-a6f8-494d-89a0-7f8317050b98.JPG)
 
+Check the link for the steps for K-Means clustering using Python -> [KMEANS.ipynb](https://github.com/evelina03/spectral_clustering/blob/main/Dataset_1/KMEANS.ipynb)
+
+
 ## Pros/Cons of K-Means Algorithm[[2]](#2)
 
 | Pros | Cons |
