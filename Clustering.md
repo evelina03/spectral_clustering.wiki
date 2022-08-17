@@ -7,5 +7,5 @@ We used two datasets for the purpose of surveying different types of clustering.
 * [KMEANS](https://github.com/evelina03/spectral_clustering/wiki/K-Means-Clustering): Centroid based clustering
 * [OPTICS](https://github.com/evelina03/spectral_clustering/wiki/OPTICS): Density based clustering
 * [Agglomerative](https://github.com/evelina03/spectral_clustering/wiki/Agglomerative-Clustering): Hierarchical based clustering
-* [Spectral](https://github.com/evelina03/spectral_clustering/wiki/Spectral-Clustering): Partitional based clustering
+* [Spectral](https://github.com/evelina03/spectral_clustering/wiki/Spectral-Clustering): Graph based clustering
 
