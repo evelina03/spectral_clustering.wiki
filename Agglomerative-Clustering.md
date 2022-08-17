@@ -19,6 +19,8 @@ After specifying the number of clusters and the type of linkage, the hierarchica
 
 ![VisHAC](https://user-images.githubusercontent.com/107316895/184953166-c3e6d1ef-50ae-4314-b177-f73204f15e5b.JPG)
 
+Check the link for the steps for agglomerative clustering using Python -> [AGGLO.ipynb](https://github.com/evelina03/spectral_clustering/blob/main/Dataset_1/AGGLO.ipynb)
+
 ## Pros/Cons of Agglomerative Clustering Algorithm
 
 | PROS | CONS |
