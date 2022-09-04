@@ -35,7 +35,7 @@ Check the link for the steps for optical clustering using Python -> [OPTICS.ipyn
 
 | PROS | CONS |
 |----------------|-------------------|
-|Discovers clusters with arbitrary shapes|Cost if more since it requires more memory space|
+|Discovers clusters with arbitrary shapes|Cost more since it requires more memory space|
 |Doesnt requires a predefined number of cluster in advance|Requires more computational power|
 |Able to identify outliers(noise data)|It is also sensitive to parameters that define density|[3]
 
