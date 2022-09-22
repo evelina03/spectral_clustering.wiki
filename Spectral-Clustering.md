@@ -11,10 +11,10 @@
 
 | Algorithm | Short definition | Complexity | Parameters | Advantages | Disadvantages
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| EIGI Algorithm [[6]](#6)| ------------- | O(n2) | ------------- | ------------- | ------------- |
+| EIGI Algorithm [[6]](#6)| linear ordering of the Fiedler eigenvector | O(n2) | ------------- | ------------- | ------------- |
 | Melo Algorithm [[4]](#4)| ------------- | O(dn2) | ------------- | ------------- | ------------- |
 | KP Algorithm [[6]](#6)| ------------- | O(n(bk2 + bklog(n))) | ------------- | ------------- | ------------- |
-| Ukmeans Algorithm [[2]](#2)| ------------- | O(ncd) | ------------- | ------------- | ------------- |
+| Ukmeans Algorithm [[2]](#2)| uses the number of points as <br/>the initial number of clusters for<br/>solving the initialization problem. | O(ncd) | n - number of data points<br/>c - number of clusters<br/>d - dimension of data points | free of initializations and parameters<br/>automatically finding the number of clusters | ------------- |
 | SM Algorithm [[3]](#3)| ------------- | O(dmn) | ------------- | ------------- | ------------- |
 | KVV Algorithm [[3]](#3)| ------------- | O(dmn) | ------------- | ------------- | ------------- |
 | NJW Algorithm [[4]](#4)| ------------- | O(dmn) | ------------- | ------------- | ------------- |
@@ -23,13 +23,16 @@
 | Multiview Algorithm [[7]](#7)| ------------- | O(n3) | n - number of data samples | ------------- | ------------- |
 | Self-tuning Algorithm | ------------- | ------------- | ------------- | ------------- | ------------- |
 
+## Applications of Spectral Clustering Algorithms
+
+
 #### References
 
 <a id="1">[1]</a>
 Aggarwal, C.C., Wang, H. (2010). A Survey of Clustering Algorithms for Graph Data. In: Aggarwal, C., Wang, H. (eds) Managing and Mining Graph Data. Advances in Database Systems, vol 40. Springer, Boston, MA. https://doi.org/10.1007/978-1-4419-6045-0_9  
 
 <a id="2">[2]</a>
-https://api.deepai.org/publication-download-pdf/unsupervised-k-means-clustering-algorithm
+K. P. Sinaga and M. -S. Yang, "Unsupervised K-Means Clustering Algorithm," in IEEE Access, vol. 8, pp. 80716-80727, 2020, https://doi.org/10.1109/ACCESS.2020.2988796
 
 <a id="3">[3]</a>
 http://www.ijecbs.com/January2011/N6Jan2011.pdf
